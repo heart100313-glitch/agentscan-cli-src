@@ -1,0 +1,36 @@
+{
+  "name": "agentscan-cli",
+  "version": "1.1.0",
+  "description": "Offline static security scanner for AI-agent-facing files (SKILL.md, scripts, MCP configs): verdicts for prompt injection, hidden instructions, dynamic-exec droppers, secret exfiltration, and risky tool manifests. Deterministic, nothing uploaded or executed.",
+  "type": "module",
+  "bin": {
+    "agent-scan": "bin/agent-scan.mjs"
+  },
+  "files": [
+    "bin",
+    "lib.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "security",
+    "static-analysis",
+    "prompt-injection",
+    "mcp",
+    "agent-skills",
+    "scanner",
+    "llm"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/heart100313-glitch/agent-scan.git"
+  },
+  "homepage": "https://heartwood-agentscan.g7rgjskkw6.workers.dev/",
+  "publishConfig": {
+    "access": "public"
+  }
+}
